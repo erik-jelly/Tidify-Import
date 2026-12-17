@@ -5,9 +5,10 @@
 # See the LICENSE file in the project root for details.
 
 import json
+from pathlib import Path
 
 def importCredentials():
-    with open("credentials.json", 'r') as f:
+    with open(Path.joinpath(Path(__file__).parent, "credentials.json"), 'r') as f:
             credentials = json.load(f)
 
     return credentials

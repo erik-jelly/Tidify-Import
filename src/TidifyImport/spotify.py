@@ -72,8 +72,7 @@ def parsePlaylists(token, response, myid):
 def getPlaylists(token):
     path = "/me/playlists"
     params = {
-        "limit" : 20,
-        "offset" : 0
+        "limit" : 50
     }
 
     playlists = []
